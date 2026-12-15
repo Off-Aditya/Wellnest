@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic>=2
+pandas
+scikit-learn==1.9.0
+joblib
+groq
+python-dotenv
